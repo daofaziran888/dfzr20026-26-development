@@ -12,6 +12,7 @@ from app.dispatch_feature import router as feature_router
 from app.dispatch_business import router as business_router
 from app.analysis import router as analysis_router
 from app.intake import router as intake_router
+from app.monitor import router as monitor_router
 from app.config import settings
 from app.routers import ROUTERS
 from app.store import store
@@ -46,3 +47,4 @@ app.include_router(analysis_router)
 app.include_router(intake_router)
 for module in ROUTERS:
     app.include_router(module.router)
+app.include_router(monitor_router)
